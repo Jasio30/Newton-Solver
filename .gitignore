@@ -1,0 +1,8 @@
+build/
+build-asan/
+*.so
+*.o
+*:Zone.Identifier
+.vscode/
+.idea/
+CMakeUserPresets.json
