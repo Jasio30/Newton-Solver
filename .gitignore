@@ -1,8 +1,10 @@
-build/
-build-asan/
+newton_ean
+test_legacy
+test_legacy_asan
+temp_jit.*
 *.so
 *.o
+build/
 *:Zone.Identifier
 .vscode/
 .idea/
-CMakeUserPresets.json
